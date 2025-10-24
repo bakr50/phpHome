@@ -1,0 +1,270 @@
+a{
+text-decoration: none;
+color: #fff;
+}
+label{
+    direction: rtl;
+    color: #ffcc00;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px #ffcc00;
+
+}
+:root{
+  --black: hsl(0 0% 0%);
+  --gray-950: hsl(0 0% 5%);
+  --gray-900: hsl(0 0% 10%);
+  --gray-850: hsl(0 0% 15%);
+  --gray-800: hsl(0 0% 20%);
+  --gray-750: hsl(0 0% 25%);
+  --gray-700: hsl(0 0% 30%);
+  --gray-650: hsl(0 0% 35%);
+  --gray-600: hsl(0 0% 40%);
+  --gray-550: hsl(0 0% 45%);
+  --gray-500: hsl(0 0% 50%); /* رمادي نقي */
+  --gray-450: hsl(0 0% 55%);
+  --gray-400: hsl(0 0% 60%);
+  --gray-350: hsl(0 0% 65%);
+  --gray-300: hsl(0 0% 70%);
+  --gray-250: hsl(0 0% 75%);
+  --gray-200: hsl(0 0% 80%);
+  --gray-150: hsl(0 0% 85%);
+  --gray-100: hsl(0 0% 90%);
+  --gray-75:  hsl(0 0% 94%);
+  --gray-50:  hsl(0 0% 96%);
+  --white: hsl(0 0% 100%);
+}
+nav{
+    background-color: var(--gray-950);
+        box-shadow: 0px 2px 8px #fff,
+        
+        2px 2px 8px #fff inset
+        ,
+        -2px -2px 8px #fff inset;
+        
+}
+body{
+background-color: #000;
+
+}
+.prime{
+    color:#fff;
+
+}
+.navbar{
+    position: sticky;
+    top: 0px;
+}
+.loop{
+    height: 650px;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 1rem;
+    background-color: var(--gray-850);
+    border-radius: 2rem;
+    padding-top: 1rem;
+}
+.loop > div{
+    height: 620px;
+    overflow-x: auto;
+    background-color: var(--gray-800);
+    padding: 10px 20px;
+    border-radius: 1rem;
+    box-shadow: 2px 2px 10px 2px #fff;
+
+
+}
+
+.loop > div > button{
+position: relative;
+left: 3rem;
+margin-bottom: .6rem;
+
+
+}
+.loop >div::-webkit-scrollbar{
+    display: none;
+}
+a:hover{
+    color: #fff;
+}
+.parentFat{
+    display: flex;
+    justify-content: space-between;
+   align-items: center;
+  margin-top: 1.5rem;
+background-color: var(--gray-850);
+color: #fff;
+  padding: 0px 8rem;
+  height: 620px;
+  box-shadow: -2px -2px 5px #fff;
+  border-radius: 2rem;
+}
+.man-table{
+    display: flex;
+    flex-direction: column;
+     width: 500px;
+     background-color: var(--gray-800);
+     padding: 10px;
+     box-shadow: 2px 2px 10px #fff;
+     border-radius: 2rem;
+}
+.man-table > div{
+    display: flex;
+    gap: 5rem; 
+    direction: rtl;
+    padding: 5px 10px;
+    justify-content: space-around;
+
+font-size: 1rem;
+border-radius: 1rem;
+}
+.man-table > div:not(:first-child){
+    margin-right: 2rem;
+    margin-top: 2rem;
+    
+    
+}
+.man-table > div:nth-child(even){
+    background-color: var(--gray-700);
+    
+}
+.insertMan form div{
+    border-radius: 2rem;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--gray-800);
+    box-shadow: 2px 2px 10px #fff;
+    width: 500px;
+    padding: 4rem;
+    gap: 20px;
+
+}
+.insertMan form div input{
+    border: none;
+outline: none;
+padding: 5px;
+    background-color: var(--gray-700);
+    font-weight: bold;
+    font-size: 20px;
+}
+.insertMan form div button{
+    background-color: #003333;
+    padding: 5px;
+    cursor: pointer;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+}
+.mes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mas p{
+color: #f00;
+
+}
+.parent-reg{
+    height: 650px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 1rem;
+    background-color: var(--gray-850);
+    border-radius: 2rem;
+    padding-top: 1rem;
+}
+.parent-reg .res{
+    background-color: var(--gray-800);
+    box-shadow: 2px 2px 5px #fff;
+    padding: 2rem;
+    width: 400px;
+        border-radius: 1rem;
+}
+.parent-reg .res p{
+        font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+}
+.parent-reg .parent-insert{
+        background-color: var(--gray-800);
+    box-shadow: 2px 2px 5px #fff;
+    height: 200px;
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 1rem;
+
+}
+.parent-reg .parent-insert label{
+        font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    letter-spacing: 1px;
+    text-transform: capitalize;
+}
+.parent-reg .parent-insert input{
+    width: 400px;
+     background-color: var(--gray-800);
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #000;   
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    margin-top: .5rem;
+    transition: background .5s ease-in-out;
+}
+.parent-reg .parent-insert input:focus{
+  border-bottom: 2px solid #fff;   
+  background-color: #fff;
+  opacity: 0.4;
+  color: #000;
+
+}
+.parent-reg .parent-insert button{
+    width: 400px;
+    margin-top: 2rem;
+    background-color: var(--gray-700);
+    box-shadow: 2px 2px 5px #fff;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    color: #fff;
+}
+.table-mult{
+    height: 650px;
+    margin-top: 1rem;
+    background-color: var(--gray-850);
+    border-radius: 2rem;
+    padding-top: 1rem;
+    width: 100%;
+        border: 2px solid var(--gray-600);
+    padding: 1.5rem;
+    
+}
+.table-mult table tr td{
+    color: #fff;
+    font-weight: bold;
+
+}
+.table-mult table{
+    width: 100%;
+
+    
+}
+.table-mult{
+    display: flex;
+    justify-content: space-between;
+
+
+}
+.table-mult table tr{
+    margin: 0px 2rem;
+}
+.table-mult table tr:nth-child(even){
+    background-color: var(--gray-800);
+    border-radius: 1rem;
+}
