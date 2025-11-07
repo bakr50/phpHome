@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+  background: linear-gradient( to right bottom, #fff, #888);
+}
+.parent{
+    aspect-ratio: 7/1;
+    padding: 2rem;
+    background: linear-gradient( to top , #a27c36,#373733);
+    border-radius: 1rem;
+    box-shadow: 2px 2px 2px #000;
+}
+.form form{
+    display: grid;
+    gap: .5rem;
+}
+.form form div{
+    display:  flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+.form form div:last-child{
+    margin-top: 1rem;
+}
+input{
+    padding: 5px;
+    border-radius:1rem ;
+    color: #000;
+}
+input[type="text"],
+input[type="email"]{
+    border: none;
+    outline: none;
+    font-weight: bold;
+    transition: all 0.5s ease-in-out;
+    box-shadow: 2px 2px 2px #444;
+}
+input[type="text"]:focus{
+    background-color: #888;
+    outline: #555 2px solid;
+}
+input[type="email"]:focus{
+    background-color: #888;
+    outline: #555 2px solid;
+
+}
+.btn{
+    background-color: #003333;
+    color: #fff;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+label{
+    font-weight: bold;
+    color: #fff;
+    text-transform: capitalize;
+
+}
+.mes{
+    font-weight: bold;
+    margin-bottom:1rem ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.success{
+    color: #fff;
+}
+.error{
+    color: #f00;
+}
+button{
+    padding: 5px;
+    border-radius: 1rem;
+}

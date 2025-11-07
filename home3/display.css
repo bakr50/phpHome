@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient( to left, #555,#a75129b3);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.parent{
+    width: 90%;
+    margin: auto;
+    margin-top: 4rem;
+    background: linear-gradient(#888,#c5bcbc);
+}
+
+table{
+    border-collapse:collapse ;
+    border: 2px solid;
+    width: 100%;
+}
+th,td{
+    padding: 5px;
+    font-weight: bold;
+}
+.link-icon{
+    display: flex;
+justify-content: space-around;
+}
+.link-icon a i{
+    cursor: pointer;
+    color: #000;
+}
+button {
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+button {
+  --primary-color: #111;
+  --hovered-color: #c84747;
+  position: relative;
+  display: flex;
+  font-weight: 600;
+  font-size: 20px;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+button p {
+  margin: 0;
+  position: relative;
+  font-size: 20px;
+  color: var(--primary-color);
+}
+
+button::after {
+  position: absolute;
+  content: "";
+  width: 0;
+  left: 0;
+  bottom: -7px;
+  background: var(--hovered-color);
+  height: 2px;
+  transition: 0.3s ease-out;
+}
+
+button p::before {
+  position: absolute;
+  /*   box-sizing: border-box; */
+  content: "Add user";
+  width: 0%;
+  inset: 0;
+  color: var(--hovered-color);
+  overflow: hidden;
+  transition: 0.3s ease-out;
+}
+
+button:hover::after {
+  width: 100%;
+}
+
+button:hover p::before {
+  width: 100%;
+}
+
+button:hover svg {
+  transform: translateX(4px);
+  color: var(--hovered-color);
+}
+
+button svg {
+  color: var(--primary-color);
+  transition: 0.2s;
+  position: relative;
+  width: 15px;
+  transition-delay: 0.2s;
+}
+button{
+    position: absolute;
+    top: 20px;
+    right: 10px ;
+}
